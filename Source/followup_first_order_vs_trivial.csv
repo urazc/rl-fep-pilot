@@ -1,0 +1,13 @@
+fault,dist,first_order_agreement,trivial_no_change_accuracy
+F1 angle sign,standard,0.9867986798679867,0.5584158415841585
+F2 angle sign if |theta|<0.02,standard,0.9099709042076992,0.7773612354521038
+F3 position +0.3,standard,0.83682,0.6350199999999999
+F4 ang. velocity x0.7,standard,0.9987,0.90546
+F5 stale cart velocity,standard,0.8445290581162325,0.7566733466933868
+F6 position clipped to 0.3,standard,0.9973468811741462,0.5148744002257973
+F1 angle sign,wide,0.9527027027027029,0.5579954954954955
+F2 angle sign if |theta|<0.02,wide,0.9011787594415198,0.7733463035019456
+F3 position +0.3,wide,0.8387,0.63634
+F4 ang. velocity x0.7,wide,0.99876,0.9119
+F5 stale cart velocity,wide,0.848376753507014,0.776813627254509
+F6 position clipped to 0.3,wide,0.9469567833149504,0.5349443497443096

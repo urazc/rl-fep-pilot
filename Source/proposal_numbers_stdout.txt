@@ -1,0 +1,37 @@
+== Section 2.2 table: success (return 500), constraint |x|<=1.6, steps with action changed ==
+none (correct)                   return500 std 100%  wide 100%  constraint wide 99%  action changed nan%
+F2 angle sign if |theta|<0.02    return500 std 100%  wide 100%  constraint wide 99%  action changed 8%
+F3 position +0.3                 return500 std 100%  wide 100%  constraint wide 81%  action changed 36%
+F4 ang. velocity x0.7            return500 std 100%  wide 100%  constraint wide 100%  action changed 9%
+F5 stale cart velocity           return500 std 100%  wide 100%  constraint wide 99%  action changed 24%
+
+== Section 1.1 / 2.2: F3 paired analysis, wide starts ==
+only faulty violates 18, only correct 0, both 1, exact McNemar p = 7.6e-06; same return in 100% of pairs
+
+== Section 2.2: independent validation, 200 fresh wide starts ==
+F1 angle sign                    only faulty   5  only correct   1  p = 2.2e-01  same return 0.0%
+F2 angle sign if |theta|<0.02    only faulty   0  only correct   0  p = 1.0e+00  same return 100.0%
+F3 position +0.3                 only faulty  36  only correct   0  p = 2.9e-11  same return 99.5%
+F4 ang. velocity x0.7            only faulty   0  only correct   1  p = 1.0e+00  same return 96.5%
+F5 stale cart velocity           only faulty   2  only correct   0  p = 5.0e-01  same return 100.0%
+F6 position clipped to 0.3       only faulty 193  only correct   0  p = 1.6e-58  same return 0.0%
+
+== Section 2.2: faults not shown in the table fail within the horizon ==
+F1 angle sign                    median episode length 15 steps
+F6 position clipped to 0.3       median episode length 231 steps
+
+== Section 2.2: calibration of the action-masking estimate (AUC, Brier) ==
+generic model worse than constant baseline (Brier) for all faults: True
+oracle feature + scale: max AUC 0.93 (F5 stale cart velocity)
+
+== Section 2.1 / Figure 2: action differences ==
+fault-free replicas vs reference: 27%-50% of steps
+  F2 angle sign if |theta|<0.02    8.0%
+  F4 ang. velocity x0.7            9.5%
+  F5 stale cart velocity           24.3%
+  F3 position +0.3                 36.5%
+  F6 position clipped to 0.3       37.4%
+  F1 angle sign                    44.2%
+
+== Pilot note: infected steps where the Q-vector changed by <= 1e-6 ==
+5 of 376,105 infected steps

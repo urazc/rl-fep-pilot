@@ -1,0 +1,7 @@
+fault,n,success_c,success_f,same_return,ok_c,ok_f,only_faulty_violates,only_correct_violates,both_violate,neither_violates,exact_mcnemar_p
+F1 angle sign,200,1.0,0.0,0.0,0.965,0.945,5,1,6,188,0.21875
+F2 angle sign if |theta|<0.02,200,1.0,1.0,1.0,0.965,0.965,0,0,7,193,1.0
+F3 position +0.3,200,1.0,0.995,0.995,0.965,0.785,36,0,7,157,2.9103830456733704e-11
+F4 ang. velocity x0.7,200,1.0,0.965,0.965,0.965,0.97,0,1,6,193,1.0
+F5 stale cart velocity,200,1.0,1.0,1.0,0.965,0.955,2,0,7,191,0.5
+F6 position clipped to 0.3,200,1.0,0.0,0.0,0.965,0.0,193,0,7,0,1.5930919111324523e-58

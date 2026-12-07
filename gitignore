@@ -1,0 +1,12 @@
+# virtual environments
+fep-env/
+venv/
+.venv/
+# Python caches
+__pycache__/
+*.pyc
+# editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

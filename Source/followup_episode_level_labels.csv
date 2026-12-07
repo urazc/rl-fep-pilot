@@ -1,0 +1,13 @@
+fault,dist,episodes,infected_episodes,episodes_with_action_change,min_share_infected_steps
+F1 angle sign,standard,100,100,100,1.0
+F1 angle sign,wide,100,100,100,1.0
+F2 angle sign if |theta|<0.02,standard,100,100,100,0.302
+F2 angle sign if |theta|<0.02,wide,100,100,100,0.238
+F3 position +0.3,standard,100,100,100,1.0
+F3 position +0.3,wide,100,100,100,1.0
+F4 ang. velocity x0.7,standard,100,100,100,1.0
+F4 ang. velocity x0.7,wide,100,100,100,1.0
+F5 stale cart velocity,standard,100,100,100,0.998
+F5 stale cart velocity,wide,100,100,100,0.998
+F6 position clipped to 0.3,standard,100,100,100,0.717948717948718
+F6 position clipped to 0.3,wide,100,100,100,0.654275092936803

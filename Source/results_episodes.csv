@@ -1,0 +1,15 @@
+fault,dist,mean_return,success,property_ok,ep_infected,ep_infected_action_masked,ep_infected_return_masked,ep_infected_property_masked,ep_action_diff_but_return_same
+none (correct),standard,500.0,1.0,1.0,,,,,
+F1 angle sign,standard,15.15,0.0,1.0,1.0,0.0,0.0,1.0,0.0
+F2 angle sign if |theta|<0.02,standard,500.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0
+F3 position +0.3,standard,500.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0
+F4 ang. velocity x0.7,standard,500.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0
+F5 stale cart velocity,standard,500.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0
+F6 position clipped to 0.3,standard,229.83,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+none (correct),wide,500.0,1.0,0.99,,,,,
+F1 angle sign,wide,17.76,0.0,0.95,1.0,0.0,0.0,0.96,0.0
+F2 angle sign if |theta|<0.02,wide,500.0,1.0,0.99,1.0,0.0,1.0,1.0,1.0
+F3 position +0.3,wide,500.0,1.0,0.81,1.0,0.0,1.0,0.82,1.0
+F4 ang. velocity x0.7,wide,500.0,1.0,1.0,1.0,0.0,1.0,0.99,1.0
+F5 stale cart velocity,wide,500.0,1.0,0.99,1.0,0.0,1.0,1.0,1.0
+F6 position clipped to 0.3,wide,226.96,0.0,0.0,1.0,0.0,0.0,0.01,0.0

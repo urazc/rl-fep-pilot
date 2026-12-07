@@ -1,0 +1,13 @@
+replica,dist,mean_return,success,property_ok,step_action_disagreement,episodes_with_disagreement
+dqn_seed0,standard,500.0,1.0,0.0,0.5,1.0
+dqn_seed0,wide,490.29,0.98,0.02,0.49109710579452975,1.0
+best_seed1,standard,500.0,1.0,0.01,0.3894,1.0
+best_seed1,wide,312.46,0.46,0.07,0.3971388337707227,1.0
+best_seed2,standard,500.0,1.0,0.0,0.4219,1.0
+best_seed2,wide,429.27,0.85,0.15,0.4488317376010436,1.0
+best_seed3,standard,500.0,1.0,1.0,0.38744,1.0
+best_seed3,wide,500.0,1.0,0.64,0.35626,1.0
+best_seed5,standard,500.0,1.0,1.0,0.26818,1.0
+best_seed5,wide,500.0,1.0,1.0,0.25044,1.0
+best_seed6,standard,498.22,0.99,0.0,0.34215808277467785,1.0
+best_seed6,wide,493.38,0.98,0.59,0.37433621143945844,1.0
