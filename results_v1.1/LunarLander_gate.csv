@@ -1,0 +1,6 @@
+agent,algo,mean_return,min_return,kept,note,env,threshold
+LunarLander_dqn_s1,dqn,176.46781010485378,-362.3596813250706,False,,LunarLander,200.0
+LunarLander_dqn_s2,dqn,185.07607924275132,-266.4866151373594,False,,LunarLander,200.0
+LunarLander_dqn_s3,dqn,203.3368599165122,-151.53489766429175,True,,LunarLander,200.0
+LunarLander_ppo_s1,ppo,256.5672658320075,102.84739502530087,True,,LunarLander,200.0
+LunarLander_a2c_s1,a2c,26.838288353254597,-488.28055144768285,False,,LunarLander,200.0

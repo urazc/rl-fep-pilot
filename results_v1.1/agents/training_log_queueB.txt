@@ -1,0 +1,7 @@
+{"env": "Acrobot", "algo": "ppo", "seed": 1, "steps": 1000000, "n_envs": 16, "minutes": 3.0, "best_eval_mean_reward": -71.5}
+{"env": "LunarLander", "algo": "dqn", "seed": 1, "steps": 100000, "n_envs": 1, "minutes": 17.8, "best_eval_mean_reward": 239.8027275}
+{"env": "LunarLander", "algo": "dqn", "seed": 2, "steps": 100000, "n_envs": 1, "minutes": 10.1, "best_eval_mean_reward": 258.2029736}
+{"env": "LunarLander", "algo": "dqn", "seed": 3, "steps": 100000, "n_envs": 1, "minutes": 9.3, "best_eval_mean_reward": 211.28403580000003}
+{"env": "LunarLander", "algo": "a2c", "seed": 1, "steps": 200000, "n_envs": 8, "minutes": 5.7, "best_eval_mean_reward": 96.59480470000001}
+{"env": "Acrobot", "algo": "a2c", "seed": 1, "steps": 500000, "n_envs": 16, "minutes": 0.9, "best_eval_mean_reward": -75.4}
+{"env": "CartPole", "algo": "a2c", "seed": 1, "steps": 500000, "n_envs": 8, "minutes": 1.2, "best_eval_mean_reward": 500.0}

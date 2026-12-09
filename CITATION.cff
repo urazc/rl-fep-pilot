@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this pilot, its data or its trained agents, please cite it as below."
-title: "Failed error propagation in RL agents: a controlled CartPole pilot"
+title: "Failed error propagation in RL agents: a controlled pilot on CartPole, Acrobot and LunarLander"
 type: software
 authors:
   - family-names: "Türker"
     given-names: "Uraz Cengiz"
 license: MIT
-date-released: "2026-12-07"
-version: "1.0.0"
+date-released: "2026-12-09"
+version: "1.1.0"
 keywords:
   - reinforcement learning
   - software testing

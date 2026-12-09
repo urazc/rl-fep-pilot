@@ -1,0 +1,33 @@
+{
+ "env": "Acrobot",
+ "property": "max |angular velocity of link 2| over the episode",
+ "property_limit": 11.316879081726071,
+ "sigma": [
+  0.5316866040229797,
+  0.6658814549446106,
+  0.6831388473510742,
+  0.6992824077606201,
+  2.2556283473968506,
+  3.520076036453247
+ ],
+ "agents": [
+  "Acrobot_dqn_s1",
+  "Acrobot_dqn_s2",
+  "Acrobot_dqn_s3",
+  "Acrobot_ppo_s1",
+  "Acrobot_a2c_s1"
+ ],
+ "solved_threshold": -100.0,
+ "features": {
+  "sign": 3,
+  "offset": 4,
+  "scale": 5,
+  "stale": 4,
+  "stuck": 0,
+  "swap": [
+   4,
+   5
+  ]
+ },
+ "frozen_at": "2026-12-09 20:30:15"
+}

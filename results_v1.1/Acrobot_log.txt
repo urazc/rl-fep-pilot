@@ -1,0 +1,18 @@
+gate Acrobot_dqn_s1 -76.6 kept 
+gate Acrobot_dqn_s2 -74.2 kept 
+gate Acrobot_dqn_s3 -84.6 kept 
+gate Acrobot_ppo_s1 -78.8 kept 
+gate Acrobot_a2c_s1 -79.5 kept 
+frozen {"env": "Acrobot", "property": "max |angular velocity of link 2| over the episode", "property_limit": 11.316879081726071, "sigma": [0.5316866040229797, 0.6658814549446106, 0.6831388473510742, 0.6992824077606201, 2.2556283473968506, 3.520076036453247], "agents": ["Acrobot_dqn_s1", "Acrobot_dqn_s2", "Acrobot_dqn_s3", "Acrobot_ppo_s1", "Acrobot_a2c_s1"], "solved_threshold": -100.0, "features": {"sign": 3, "offset": 4, "scale": 5, "stale": 4, "stuck": 0, "swap": [4, 5]}, "frozen_at": "2026-12-09 20:30:15"}
+done Acrobot_dqn_s1 standard 86s
+done Acrobot_dqn_s1 wide 64s
+done Acrobot_dqn_s2 standard 57s
+done Acrobot_dqn_s2 wide 64s
+done Acrobot_dqn_s3 standard 64s
+done Acrobot_dqn_s3 wide 67s
+done Acrobot_ppo_s1 standard 91s
+done Acrobot_ppo_s1 wide 87s
+done Acrobot_a2c_s1 standard 94s
+done Acrobot_a2c_s1 wide 85s
+replicas done
+wrote 11000 episode rows

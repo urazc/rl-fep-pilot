@@ -1,0 +1,9 @@
+{
+ "env": "LunarLander",
+ "algo": "dqn",
+ "seed": 1,
+ "steps": 100000,
+ "n_envs": 1,
+ "minutes": 17.8,
+ "best_eval_mean_reward": 239.8027275
+}

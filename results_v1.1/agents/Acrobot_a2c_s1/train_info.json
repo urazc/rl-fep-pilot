@@ -1,0 +1,9 @@
+{
+ "env": "Acrobot",
+ "algo": "a2c",
+ "seed": 1,
+ "steps": 500000,
+ "n_envs": 16,
+ "minutes": 0.9,
+ "best_eval_mean_reward": -75.4
+}

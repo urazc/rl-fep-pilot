@@ -1,0 +1,31 @@
+{
+ "env": "CartPole",
+ "property": "max |cart position| over the episode",
+ "property_limit": 2.2466049790382385,
+ "sigma": [
+  0.9841740727424622,
+  0.4156295657157898,
+  0.045791175216436386,
+  0.20729582011699677
+ ],
+ "agents": [
+  "CartPole_dqn_best_seed4",
+  "CartPole_dqn_best_seed1",
+  "CartPole_dqn_best_seed2",
+  "CartPole_ppo_s1",
+  "CartPole_a2c_s1"
+ ],
+ "solved_threshold": 475.0,
+ "features": {
+  "sign": 2,
+  "offset": 0,
+  "scale": 3,
+  "stale": 1,
+  "stuck": 0,
+  "swap": [
+   1,
+   3
+  ]
+ },
+ "frozen_at": "2026-12-09 20:32:59"
+}

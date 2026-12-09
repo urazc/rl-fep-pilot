@@ -1,0 +1,9 @@
+agent,algo,mean_return,min_return,kept,note,env,threshold
+CartPole_dqn_best_seed4,dqn,500.0,500.0,True,,CartPole,475.0
+CartPole_dqn_best_seed1,dqn,500.0,500.0,True,,CartPole,475.0
+CartPole_dqn_best_seed2,dqn,500.0,500.0,True,,CartPole,475.0
+CartPole_dqn_best_seed3,dqn,500.0,500.0,False,passed; not needed (three DQN agents already kept),CartPole,475.0
+CartPole_dqn_best_seed5,dqn,500.0,500.0,False,passed; not needed (three DQN agents already kept),CartPole,475.0
+CartPole_dqn_best_seed6,dqn,498.58,358.0,False,passed; not needed (three DQN agents already kept),CartPole,475.0
+CartPole_ppo_s1,ppo,498.94,394.0,True,,CartPole,475.0
+CartPole_a2c_s1,a2c,500.0,500.0,True,,CartPole,475.0

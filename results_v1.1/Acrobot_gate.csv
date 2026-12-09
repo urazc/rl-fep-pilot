@@ -1,0 +1,6 @@
+agent,algo,mean_return,min_return,kept,note,env,threshold
+Acrobot_dqn_s1,dqn,-76.58,-101.0,True,,Acrobot,-100.0
+Acrobot_dqn_s2,dqn,-74.24,-145.0,True,,Acrobot,-100.0
+Acrobot_dqn_s3,dqn,-84.61,-500.0,True,,Acrobot,-100.0
+Acrobot_ppo_s1,ppo,-78.77,-318.0,True,,Acrobot,-100.0
+Acrobot_a2c_s1,a2c,-79.49,-117.0,True,,Acrobot,-100.0

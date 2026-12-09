@@ -1,0 +1,4 @@
+env,pairs,step_disagreement,episodes_with_disagreement,replica_pass
+Acrobot,20.0,0.12126168224299065,0.999,0.948
+CartPole,20.0,0.3593628072815165,1.0,0.996
+LunarLander,2.0,0.5987539182922722,1.0,0.845

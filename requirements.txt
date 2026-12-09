@@ -6,3 +6,5 @@ scipy==1.18.1
 stable_baselines3==2.9.2
 statsmodels==0.15.0
 torch==2.15.0
+box2d==2.3.10
+pygame==2.6.1

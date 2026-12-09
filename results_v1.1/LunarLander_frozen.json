@@ -1,0 +1,32 @@
+{
+ "env": "LunarLander",
+ "property": "|horizontal distance from the pad| at the end of the episode",
+ "property_limit": 0.3319273769855499,
+ "sigma": [
+  0.1860523670911789,
+  0.45041847229003906,
+  0.20531870424747467,
+  0.20412033796310425,
+  0.12242259085178375,
+  0.10260001569986343,
+  0.44872716069221497,
+  0.4403887391090393
+ ],
+ "agents": [
+  "LunarLander_dqn_s3",
+  "LunarLander_ppo_s1"
+ ],
+ "solved_threshold": 200.0,
+ "features": {
+  "sign": 4,
+  "offset": 0,
+  "scale": 3,
+  "stale": 5,
+  "stuck": 6,
+  "swap": [
+   6,
+   7
+  ]
+ },
+ "frozen_at": "2026-12-09 21:20:28"
+}

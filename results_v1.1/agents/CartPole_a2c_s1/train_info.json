@@ -1,0 +1,9 @@
+{
+ "env": "CartPole",
+ "algo": "a2c",
+ "seed": 1,
+ "steps": 500000,
+ "n_envs": 8,
+ "minutes": 1.2,
+ "best_eval_mean_reward": 500.0
+}
