@@ -1,0 +1,4 @@
+env,episodes,replay_flag_steps,replay_flag_episodes,action_change_steps,verdict_change
+Acrobot,1000.0,1.0,1.0,0.005507124688217717,0.041
+CartPole,1000.0,1.0,1.0,0.03242022701588031,0.081
+LunarLander,400.0,1.0,1.0,0.14837209302325582,0.215

@@ -1,0 +1,5 @@
+agent,mean_return,kept
+ppo_s1,-73.55,True
+ppo_s2,-76.79,True
+a2c_s1,-81.32,True
+a2c_s2,-77.48,True

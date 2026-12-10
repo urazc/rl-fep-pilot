@@ -1,0 +1,39 @@
+{
+ "agents_needed": {
+  "Acrobot": {
+   "median": 3.0,
+   "p90": 15.40000000000001,
+   "max": 57
+  },
+  "CartPole": {
+   "median": 20.0,
+   "p90": 60.0,
+   "max": 60
+  },
+  "LunarLander": {
+   "median": 15.0,
+   "p90": 46.800000000000004,
+   "max": 78
+  }
+ },
+ "h1a_spearman_between_algorithms": {
+  "Acrobot": {
+   "a2c-dqn": 0.513,
+   "a2c-ppo": 0.691,
+   "dqn-ppo": 0.571
+  },
+  "CartPole": {
+   "a2c-dqn": 0.685,
+   "a2c-ppo": 0.855,
+   "dqn-ppo": 0.591
+  },
+  "LunarLander": {
+   "dqn-ppo": 0.847
+  }
+ },
+ "h1b_masked_standard_visible_wide": {
+  "Acrobot": "0 of 45",
+  "CartPole": "3 of 45",
+  "LunarLander": "0 of 18"
+ }
+}
